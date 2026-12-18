@@ -1,0 +1,195 @@
+{
+  "passwordHash": "42a1a4cdf654dfd0c8dba842f8b990e1:1e8b5846c2b038826a6746655eb2506ab9688d19c76b55baa7f13bbcc5166590",
+  "services": [
+    {
+      "id": "gtp-m1",
+      "name": "ГТП — лек автомобил",
+      "category": "gtp",
+      "durationMin": 30,
+      "price": null,
+      "sort": 10,
+      "description": "Годишен технически преглед на лек автомобил. Разрешение № 1939."
+    },
+    {
+      "id": "gtp-n1",
+      "name": "ГТП — лекотоварен до 3,5 т",
+      "category": "gtp",
+      "durationMin": 45,
+      "price": null,
+      "sort": 20,
+      "description": "Годишен технически преглед на бус или лекотоварен автомобил до 3,5 т."
+    },
+    {
+      "id": "gtp-n",
+      "name": "ГТП — камион над 3,5 т",
+      "category": "gtp",
+      "durationMin": 60,
+      "price": null,
+      "sort": 30,
+      "description": "Годишен технически преглед на камион и тежко ремарке."
+    },
+    {
+      "id": "gtp-bus",
+      "name": "ГТП — автобус / микробус",
+      "category": "gtp",
+      "durationMin": 60,
+      "price": null,
+      "sort": 40,
+      "description": "Годишен технически преглед на автобус или микробус."
+    },
+    {
+      "id": "gtp-o",
+      "name": "ГТП — ремарке",
+      "category": "gtp",
+      "durationMin": 30,
+      "price": null,
+      "sort": 50,
+      "description": "Годишен технически преглед на ремарке."
+    },
+    {
+      "id": "q-diag",
+      "name": "Q-Service — диагностика",
+      "category": "qservice",
+      "durationMin": 60,
+      "price": null,
+      "sort": 60,
+      "description": "Компютърна диагностика по стандарта на мрежата Q-Service Truck.",
+      "hidden": true
+    },
+    {
+      "id": "q-brake",
+      "name": "Q-Service — спирачна система",
+      "category": "qservice",
+      "durationMin": 120,
+      "price": null,
+      "sort": 70,
+      "description": "Проверка и ремонт на спирачки за тежкотоварен автомобил. Услуга Q-Service.",
+      "hidden": true
+    },
+    {
+      "id": "q-maint",
+      "name": "Q-Service — периодично обслужване",
+      "category": "qservice",
+      "durationMin": 90,
+      "price": null,
+      "sort": 80,
+      "description": "Планово обслужване в сервиз от мрежата Q-Service Truck.",
+      "hidden": true
+    },
+    {
+      "id": "q-chassis",
+      "name": "Q-Service — ходова част",
+      "category": "qservice",
+      "durationMin": 120,
+      "price": null,
+      "sort": 90,
+      "description": "Окачване, мостове и ходова част. Отбелязана услуга Q-Service.",
+      "hidden": true
+    },
+    {
+      "id": "diag-car",
+      "name": "Диагностика — лек автомобил",
+      "category": "other",
+      "durationMin": 60,
+      "price": null,
+      "sort": 100,
+      "description": "Компютърна диагностика на лек автомобил.",
+      "hidden": true
+    },
+    {
+      "id": "oil",
+      "name": "Масла и филтри",
+      "category": "other",
+      "durationMin": 45,
+      "price": null,
+      "sort": 110,
+      "description": "Смяна на масло и филтри.",
+      "hidden": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "ПРМ-6260",
+      "serviceId": "gtp-m1",
+      "serviceName": "ГТП — лек автомобил",
+      "category": "gtp",
+      "bay": "gtp",
+      "bayLabel": "ГТП линия",
+      "durationMin": 30,
+      "price": null,
+      "date": "2026-12-19",
+      "time": "09:00",
+      "name": "Иван Петров",
+      "phone": "0888123456",
+      "vehicle": "VW Crafter",
+      "plate": "СТ1234ВТ",
+      "note": "газ",
+      "status": "pending",
+      "createdAt": "2026-12-18T07:17:23.311Z"
+    },
+    {
+      "id": "ПРМ-9642",
+      "serviceId": "q-diag",
+      "serviceName": "Q-Service — диагностика",
+      "category": "qservice",
+      "bay": "workshop",
+      "bayLabel": "Сервизен бокс",
+      "durationMin": 60,
+      "price": null,
+      "date": "2026-12-19",
+      "time": "09:00",
+      "name": "Георги",
+      "phone": "0888111222",
+      "vehicle": "Volvo FH",
+      "plate": "СТ5555КН",
+      "note": "",
+      "status": "pending",
+      "createdAt": "2026-12-18T07:17:23.316Z"
+    },
+    {
+      "id": "ПРМ-3240",
+      "serviceId": "q-diag",
+      "serviceName": "Q-Service — диагностика",
+      "category": "qservice",
+      "bay": "workshop",
+      "bayLabel": "Сервизен бокс",
+      "durationMin": 60,
+      "price": null,
+      "date": "2026-12-24",
+      "time": "12:30",
+      "name": "петя",
+      "phone": "0878769191",
+      "vehicle": "форд",
+      "plate": "СТ3931ТН",
+      "note": "",
+      "status": "pending",
+      "createdAt": "2026-12-18T07:20:24.809Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_14c41b",
+      "bookingId": "ПРМ-3240",
+      "title": "Нов запазен час",
+      "body": "петя · Q-Service — диагностика · 24.12.2026 в 12:30 · 0878769191",
+      "createdAt": "2026-12-18T07:20:24.809Z",
+      "read": false
+    },
+    {
+      "id": "ntf_f41885",
+      "bookingId": "ПРМ-9642",
+      "title": "Нов запазен час",
+      "body": "Георги · Q-Service — диагностика · 19.12.2026 в 09:00 · 0888111222",
+      "createdAt": "2026-12-18T07:17:23.316Z",
+      "read": false
+    },
+    {
+      "id": "ntf_cd76ae",
+      "bookingId": "ПРМ-6260",
+      "title": "Нов запазен час",
+      "body": "Иван Петров · ГТП — лек автомобил · 19.12.2026 в 09:00 · 0888123456",
+      "createdAt": "2026-12-18T07:17:23.311Z",
+      "read": false
+    }
+  ]
+}
