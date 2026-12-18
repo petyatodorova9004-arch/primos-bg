@@ -1,0 +1,9 @@
+{
+  "name": "primos-bg",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Сайт за записване на час и управление на автосервиз Примос БГ",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
