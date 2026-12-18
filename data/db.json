@@ -124,7 +124,7 @@
       "vehicle": "VW Crafter",
       "plate": "СТ1234ВТ",
       "note": "газ",
-      "status": "pending",
+      "status": "cancelled",
       "createdAt": "2026-12-18T07:17:23.311Z"
     },
     {
@@ -143,7 +143,7 @@
       "vehicle": "Volvo FH",
       "plate": "СТ5555КН",
       "note": "",
-      "status": "pending",
+      "status": "cancelled",
       "createdAt": "2026-12-18T07:17:23.316Z"
     },
     {
@@ -162,7 +162,7 @@
       "vehicle": "форд",
       "plate": "СТ3931ТН",
       "note": "",
-      "status": "pending",
+      "status": "cancelled",
       "createdAt": "2026-12-18T07:20:24.809Z"
     }
   ],
@@ -173,7 +173,7 @@
       "title": "Нов запазен час",
       "body": "петя · Q-Service — диагностика · 24.12.2026 в 12:30 · 0878769191",
       "createdAt": "2026-12-18T07:20:24.809Z",
-      "read": false
+      "read": true
     },
     {
       "id": "ntf_f41885",
@@ -181,7 +181,7 @@
       "title": "Нов запазен час",
       "body": "Георги · Q-Service — диагностика · 19.12.2026 в 09:00 · 0888111222",
       "createdAt": "2026-12-18T07:17:23.316Z",
-      "read": false
+      "read": true
     },
     {
       "id": "ntf_cd76ae",
@@ -189,7 +189,7 @@
       "title": "Нов запазен час",
       "body": "Иван Петров · ГТП — лек автомобил · 19.12.2026 в 09:00 · 0888123456",
       "createdAt": "2026-12-18T07:17:23.311Z",
-      "read": false
+      "read": true
     }
   ]
 }
